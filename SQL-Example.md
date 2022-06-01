@@ -21,15 +21,15 @@ CREATE TABLE `Thread`(
 INSERT INTO `User` (username) VALUES ("User1"), ("User2"), ("User3"), ("User4");
 
 INSERT INTO `Thread` (content, likes, thread_id, parent_thread_id, user_id) VALUES
-("Thread 1.0 : Hello World!", 5, 1, NULL, 1),							-- id 1
-("Thread 1.1 : Omegle in the sauce!", 9, 1, 1, 1),						-- id 2
-("Thread 1.2 : Twitter buyout by Elon Musk", 7, 1, 2, 1),				-- id 3
+("Thread 1.0 : Hello World!", 5, 1, NULL, 1),					-- id 1
+("Thread 1.1 : Omegle in the sauce!", 9, 1, 1, 1),				-- id 2
+("Thread 1.2 : Twitter buyout by Elon Musk", 7, 1, 2, 1),		        -- id 3
 ("Thread 2.0 : League of legends is fun lol", 12, 2, NULL, 2),			-- id 4
-("Thread 2.1 : Jungle is the best role", 60, 2, 5, 2),					-- id 5
-("Thread 3.0 : ADC, what a wonderful place to play", 3, 3, NULL, 3),	-- id 6
+("Thread 2.1 : Jungle is the best role", 60, 2, 5, 2),				-- id 5
+("Thread 3.0 : ADC, what a wonderful place to play", 3, 3, NULL, 3),	        -- id 6
 
-("Comment 1.0 : Let's start coding", 9, 4, 1, 4),						-- id 7
-("Comment 1.0 : How are you doing?", 4, 5, 1, 3),						-- id 8
+("Comment 1.0 : Let's start coding", 9, 4, 1, 4),				-- id 7
+("Comment 1.0 : How are you doing?", 4, 5, 1, 3),				-- id 8
 ("Comment 1.1 : Don't worry, be happy", 33, 6, 2, 2),				-- id 9
 ("Comment 2.1 : Yeah but it's quite hard to play", 45, 7, 5, 3),		-- id 10
 
