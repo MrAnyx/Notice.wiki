@@ -1,0 +1,1 @@
+The entire app will be available when logged in except for specific threads.
